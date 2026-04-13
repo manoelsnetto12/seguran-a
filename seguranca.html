@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Segurança Eletrônica PRO</title>
+<style>
+body {
+  font-family: Arial;
+  background: #020617;
+  color: white;
+  padding: 20px;
+}
+
+.card {
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #ef4444;
+  border: none;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Monitoramento CFTV</h1>
+
+<div class="card">
+  <p>Status do Sistema: <span id="status">DESLIGADO</span></p>
+
+  <button onclick="ligar()">Ligar Sistema</button>
+  <button onclick="desligar()">Desligar Sistema</button>
+</div>
+
+<script>
+function ligar() {
+  document.getElementById('status').innerText = "ATIVO 🟢";
+}
+
+function desligar() {
+  document.getElementById('status').innerText = "DESLIGADO 🔴";
+}
+</script>
+
+</body>
+</html>
